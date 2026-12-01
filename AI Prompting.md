@@ -58,3 +58,9 @@ Niche languages, events after the knowledge cutoff, 'local' or not publicly avai
 - Does my conversation fit into the knowledge window
 - Is there a gap between my prompt and my intent
 - Is my reasoning too long, do I need checkpoints?
+
+## Best practices
+- connected issues should be adressed together, independent issues separately. combining unrelated issues into the same prompt is harmful: it divides the agent's attention
+- _local-then-global_ a pattern for review: analyze each file in isolation, then make one additional pass to check the relations
+- remember that when batching, there are no turns so you cannot use tools
+- schemas guarantee structure but not semantics, you need a hook for that
